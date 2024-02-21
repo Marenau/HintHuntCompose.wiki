@@ -1,6 +1,7 @@
-# HintHunt 
-
 # Добро пожаловать в Wiki HintHunt!
+
+![logo](https://github.com/svetazhar7/HintHuntPictures/blob/master/logo.png)
+
 
 
 HintHunt - это захватывающая игра, основанная на популярной настольной игре Code Names. Здесь вы найдете информацию о правилах, стратегиях и многом другом.
